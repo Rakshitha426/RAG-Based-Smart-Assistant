@@ -1,0 +1,18 @@
+# React
+frontend/node_modules/
+
+# Python
+backend/venv/
+backend/__pycache__/
+
+# Environment files
+backend/.env
+
+# Database
+backend/chroma_db/
+
+# Uploads
+backend/uploads/
+
+# Zip files
+*.zip
